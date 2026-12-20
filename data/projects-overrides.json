@@ -69,6 +69,10 @@
         {
           "text": "View Thesis",
           "url": "https://thesis.lib.nccu.edu.tw/detail/ea105ef0b7e1d63fbdfebb63f4950617/?seq=6"
+        },
+        {
+          "text": "View Github",
+          "url": "https://github.com/IgnatiusHarry/Trump-Bitcoin-LLM-Thesis"
         }
       ]
     },
@@ -225,6 +229,10 @@
         {
           "text": "查看論文",
           "url": "https://thesis.lib.nccu.edu.tw/detail/ea105ef0b7e1d63fbdfebb63f4950617/?seq=6"
+        },
+        {
+          "text": "查看 GitHub",
+          "url": "https://github.com/IgnatiusHarry/Trump-Bitcoin-LLM-Thesis"
         }
       ]
     },
